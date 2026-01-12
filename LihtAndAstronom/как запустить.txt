@@ -1,0 +1,22 @@
+ИНСТРУКЦИЯ ПО ЗАПУСКУ
+
+1. Распаковать архив questlog.zip
+
+2. Открыть 2 терминала
+
+3. ТЕРМИНАЛ 1 - Backend:
+   cd путь\к\questlog\backend
+   python -m venv venv
+   venv\Scripts\activate
+   pip install -r requirements.txt
+   python manage.py migrate
+   python manage.py runserver
+
+4. ТЕРМИНАЛ 2 - Frontend:
+   cd путь\к\questlog\frontend
+   npm install
+   npm start
+
+5. Открыть в браузере: http://localhost:3000
+
+6. Зарегистрироваться
